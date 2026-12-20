@@ -71,6 +71,7 @@ Awesome ChatGPT
 ## 工具
 
 - [ChatGPT-i18n](https://chatgpt-i18n.vercel.app) Localize your websites with AI assistance. [:octocat:](https://github.com/ObservedObserver/chatgpt-i18n)
+- [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle) - Edge 浏览器扩展：将 ChatGPT / Claude / Gemini 单条对话在本地导出为 Markdown / TXT / JSON / CSV / Word / PDF，无账号、无上传、无遥测；免费 3 次/天，Pro ¥19.9 一次性激活（作者自荐，闭源，仅 Edge 商店版）
 - [智造喵下载](https://chat.plexpt.com)
 - [Poe](https://poe.com) 多种 AI 的集合版本
 - [Tune Chat](https://chat.tune.app/) 一个人工智能聊天应用程序
