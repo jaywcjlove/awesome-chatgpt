@@ -57,6 +57,7 @@ Awesome ChatGPT
 - [Jan](https://github.com/menloresearch/jan) - An open-source alternative to ChatGPT that runs entirely offline on your computer.
 - [Witsy](https://github.com/nbonamy/witsy) - desktop AI assistant / universal MCP client.
 - [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) - A smart assistant that connects powerful AI to your personal world
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## 集合
 
