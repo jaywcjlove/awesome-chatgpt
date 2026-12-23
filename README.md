@@ -85,6 +85,7 @@ Awesome ChatGPT
 - [人工智能营销文案和内容创作工具](https://www.copy.ai/)
 - [AI写作，文案，释义工具](https://writesonic.com/)
 - [微软必应推出的基于DALL·E的AI图像生成工具](https://cn.bing.com/create)
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) 开源免费临床计算器（60项）、健康自测（52项）、5套 Agent Skill 与免鉴权 Remote MCP（支持15种语言，Zero-PHI）。 [:octocat:](https://github.com/healthvietnam/healthvietnam.com)
 
 ## Web 应用
 
