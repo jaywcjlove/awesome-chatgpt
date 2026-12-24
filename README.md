@@ -57,6 +57,7 @@ Awesome ChatGPT
 - [Jan](https://github.com/menloresearch/jan) - An open-source alternative to ChatGPT that runs entirely offline on your computer.
 - [Witsy](https://github.com/nbonamy/witsy) - desktop AI assistant / universal MCP client.
 - [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) - A smart assistant that connects powerful AI to your personal world
+- [Cue by Sophon](https://heycue.io/zh) 跨平台（macOS / Windows）端侧语音 AI 桌面助手，入选 Google DeepMind Gemmaverse 案例，提供永久免费档（每日 200 AI Credits）
 
 ## 集合
 
@@ -86,6 +87,7 @@ Awesome ChatGPT
 - [AI写作，文案，释义工具](https://writesonic.com/)
 - [微软必应推出的基于DALL·E的AI图像生成工具](https://cn.bing.com/create)
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) 开源免费临床计算器（60项）、健康自测（52项）、5套 Agent Skill 与免鉴权 Remote MCP（支持15种语言，Zero-PHI）。 [:octocat:](https://github.com/healthvietnam/healthvietnam.com)
+- [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) MIT 开源零依赖离线 PDF 涂黑漏字与隐藏元数据审计工具（支持 CLI `sophon-pdf-audit`、OASIS SARIF 2.1.0、stdio/Streamable HTTP MCP、GitHub Action、`pre-commit` 与 Agent Skill，零上传）
 
 ## Web 应用
 
