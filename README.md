@@ -160,6 +160,7 @@ Awesome ChatGPT
 - https://github.com/ai-dashboad/ai-panel
 - https://github.com/MartialBE/one-api
 - https://github.com/songquanpeng/one-api
+- https://martllm.com/docs/mcp 🔐
 
 ## 竞品
 
