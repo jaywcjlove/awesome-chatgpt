@@ -181,6 +181,5 @@ Awesome ChatGPT
 - Devv https://devv.ai
 - Qwen https://chat.qwen.ai
 - Kimi AI https://www.kimi.com
-
 - Seb AI https://sebaioffical.lovable.app Free AI chat, no sign-up; free S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; API with tools and reasoning
 
