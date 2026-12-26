@@ -92,6 +92,7 @@ Awesome ChatGPT
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) 开源免费临床计算器（60项）、健康自测（52项）、5套 Agent Skill 与免鉴权 Remote MCP（支持15种语言，Zero-PHI）。 [:octocat:](https://github.com/healthvietnam/healthvietnam.com)
 - [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) MIT 开源零依赖离线 PDF 涂黑漏字与隐藏元数据审计工具（支持 CLI `sophon-pdf-audit`、OASIS SARIF 2.1.0、stdio/Streamable HTTP MCP、GitHub Action、`pre-commit` 与 Agent Skill，零上传）
 - [Magic Hour MCP](https://magichour.ai/mcp) 官方托管的 Remote MCP（Streamable HTTP，OAuth 登录），在 ChatGPT 等 MCP 客户端中生成和编辑视频、图片与音频，支持图生视频、换脸、口型同步与视频翻译配音，生成时消耗账户积分
+- [数卡星球](https://shukaplanet.com/) AI 订阅价格比价与付款排障：汇总 ChatGPT Plus、Claude、Gemini 等订阅的市场报价、交付方式与质保口径，标注样本量和更新时间，免费查询 [:octocat:](https://github.com/xwdeshenghuo/ai-subscription-price-compare)
 
 ## Web 应用
 
