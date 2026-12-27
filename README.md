@@ -142,6 +142,7 @@ Awesome ChatGPT
 - https://anse.app [:octocat:](https://github.com/anse-app/anse)
 - https://chatgpt.nextweb.fun/#/chat 👍 [:octocat:](https://github.com/Yidadaa/ChatGPT-Next-Web)
 - https://chatkit.app 🔐
+- https://unbottled.ai [:octocat:](https://github.com/techfreaque/next-vibe)
 
 ## 绘图
 
