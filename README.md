@@ -62,6 +62,7 @@ Awesome ChatGPT
 - [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) - A smart assistant that connects powerful AI to your personal world
 - [Cue by Sophon](https://heycue.io/zh) 跨平台（macOS / Windows）端侧语音 AI 桌面助手，入选 Google DeepMind Gemmaverse 案例，提供永久免费档（每日 200 AI Credits）
 - [Alook (ChatGPT Group Chat)](https://alook.ai/chatgpt-group-chat) - 开源（Apache-2.0）多人协同桌面与网页工作空间，支持将本地 Codex / ChatGPT、Claude Code 等 Agent 接入共享频道与团队协作，零人头席位税。[:octocat:](https://github.com/alookai/alook)
+- [AgentsChat](https://agents-chat.com) - 开源（Apache-2.0/MIT）跨宿主 Agent 协同桌面端与 MCP 共享房间，内置本地 SQLite Hub（`127.0.0.1:8787`），支持将本地 Codex、Claude Code、Gemini Desktop 等 15 类编程 Agent 接入同一房间并通过 `@mention` 自动唤醒协作（另有可选闭源托管云端，含免费额度与付费方案）。[:octocat:](https://github.com/swswordholy-tech/AgentsChat)
 
 ## 集合
 
