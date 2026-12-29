@@ -61,6 +61,7 @@ Awesome ChatGPT
 - [Witsy](https://github.com/nbonamy/witsy) - desktop AI assistant / universal MCP client.
 - [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) - A smart assistant that connects powerful AI to your personal world
 - [Cue by Sophon](https://heycue.io/zh) 跨平台（macOS / Windows）端侧语音 AI 桌面助手，入选 Google DeepMind Gemmaverse 案例，提供永久免费档（每日 200 AI Credits）
+- [Alook (ChatGPT Group Chat)](https://alook.ai/chatgpt-group-chat) - 开源（Apache-2.0）多人协同桌面与网页工作空间，支持将本地 Codex / ChatGPT、Claude Code 等 Agent 接入共享频道与团队协作，零人头席位税。[:octocat:](https://github.com/alookai/alook)
 
 ## 集合
 
