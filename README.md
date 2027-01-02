@@ -93,6 +93,7 @@ Awesome ChatGPT
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) 开源免费临床计算器（60项）、健康自测（52项）、5套 Agent Skill 与免鉴权 Remote MCP（支持15种语言，Zero-PHI）。 [:octocat:](https://github.com/healthvietnam/healthvietnam.com)
 - [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) MIT 开源零依赖离线 PDF 涂黑漏字与隐藏元数据审计工具（支持 CLI `sophon-pdf-audit`、OASIS SARIF 2.1.0、stdio/Streamable HTTP MCP、GitHub Action、`pre-commit` 与 Agent Skill，零上传）
 - [Magic Hour MCP](https://magichour.ai/mcp) 官方托管的 Remote MCP（Streamable HTTP，OAuth 登录），在 ChatGPT 等 MCP 客户端中生成和编辑视频、图片与音频，支持图生视频、换脸、口型同步与视频翻译配音，生成时消耗账户积分
+- [GenPlenty MCP](https://github.com/CreativeValue/genplenty-mcp) 在 Claude Code、Codex 或 Cursor 中先查询图片和视频生成所需积分，再将静态图片作为视频首帧。通过 OAuth 登录，生成任务消耗积分。
 - [OpeningsFirst](https://openingsfirst.com/ai) 求职插件，也可作为 Remote MCP（OAuth 登录）使用：在 ChatGPT 中查找来自企业官方招聘页的新职位（以美国和印度为主），按职位修改简历并跟踪申请进度。可免费完成一次完整申请，之后需付费会员。
 
 ## Web 应用
